@@ -1,0 +1,5 @@
+google-genai>=0.4.0
+python-dotenv>=1.0.0
+google-adk>=0.1.0
+pandas>=2.0.0          # For data handling
+requests>=2.31.0       # For making HTTP calls
