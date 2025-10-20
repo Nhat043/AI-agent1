@@ -1,0 +1,61 @@
+# ADK Configuration for agent2 learning project
+name: "adk-patterns-learning"
+version: "1.0.0"
+description: "Comprehensive ADK patterns learning project"
+
+# Agent configurations
+agents:
+  # Main patterns learning agent
+  adk_patterns_agent:
+    path: "main.py"
+    description: "Main ADK patterns learning agent"
+    model: "gemini-2.5-flash"
+    temperature: 0.2
+
+  # Sub-agents example
+  research_agent:
+    path: "sub_agents/research_agent.py"
+    description: "Research agent with specialized sub-agents"
+    model: "gemini-2.5-flash"
+    temperature: 0.2
+
+  # Sequences example
+  data_processor:
+    path: "sequences/data_processing.py"
+    description: "Sequential data processing pipeline"
+    model: "gemini-2.5-flash"
+    temperature: 0.1
+
+  # Loops example
+  batch_processor:
+    path: "loops/batch_processing.py"
+    description: "Batch processing with loops"
+    model: "gemini-2.5-flash"
+    temperature: 0.1
+
+  # Parallel example
+  parallel_searcher:
+    path: "parallel/concurrent_search.py"
+    description: "Parallel search across multiple agents"
+    model: "gemini-2.5-flash"
+    temperature: 0.2
+
+  # Combined example
+  complex_workflow:
+    path: "combined/complex_workflow.py"
+    description: "Complex workflow combining all patterns"
+    model: "gemini-2.5-flash"
+    temperature: 0.2
+
+# Development settings
+development:
+  auto_reload: true
+  debug: true
+  log_level: "INFO"
+
+# Web interface settings
+web:
+  port: 8080
+  host: "localhost"
+  title: "ADK Patterns Learning"
+  description: "Learn ADK patterns with interactive examples"
